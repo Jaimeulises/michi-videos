@@ -224,6 +224,18 @@ Descripción:
 
 La versión vieja, sin dibujos (`seguidores/seguidores-zodiaco.mp4`), ya no se usa.
 
+### S6 · Si hablas español, ya sabes pronunciar esto (las 5 vocales)
+
+**[Descargar el vídeo (44 s)](https://raw.githubusercontent.com/Jaimeulises/michi-videos/laminas/seguidores/seguidores-vocales.mp4)**
+
+Portada: el segundo 0, con el título y あいうえお en grande. (30 de noviembre.)
+
+Descripción:
+
+```
+Si hablas español, ya sabes pronunciar あいうえお: son nuestras vocales en otro orden. Y かきくけこ suenan «ca, qui, cu, que, co». Pero ojo: おばさん es «tía» y おばあさん, «abuela». Si おじさん es «tío», ¿qué es おじいさん? 👀 Nivel JLPT N5. #aprenderjapones #japones #japonesparaprincipiantes #nihongo #JLPTN5 · Trazos: KanjiVG (CC BY-SA 3.0)
+```
+
 ---
 
 ## En pausa · Sin anuncios (iba el miércoles 18)
