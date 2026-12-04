@@ -248,6 +248,18 @@ Descripción:
 La regla de los verbos también sirve para ligar 😏 Cambia ます por ませんか: たべませんか (¿comemos?), のみませんか (¿tomamos algo?), うちで えいがを みませんか (¿vemos una peli en mi casa?). Spoiler: nadie ve la peli. Si いきます es «voy», ¿cómo dices «¿vamos?»? 👀 Nivel JLPT N5. #aprenderjapones #japones #japonesparaprincipiantes #nihongo #JLPTN5 · Trazos: KanjiVG (CC BY-SA 3.0)
 ```
 
+### S8 · 先生: ¿a quién más se lo dicen en Japón? (anime)
+
+**[Descargar el vídeo (34 s)](https://raw.githubusercontent.com/Jaimeulises/michi-videos/laminas/anime/anime-3-sensei.mp4)**
+
+Portada: el segundo 0, con el héroe y 先生 en grande. (4 de diciembre.)
+
+Descripción:
+
+```
+En Naruto, 先生 es su maestro. ¿A quién más se lo dicen en Japón? 👀 También al médico: 先生、ありがとうございました (sensei, arigatō gozaimashita), «Gracias, doctor». Nivel JLPT N5. #aprenderjapones #japones #nihongo #anime #naruto · Trazos: KanjiVG (CC BY-SA 3.0)
+```
+
 ---
 
 ## En pausa · Sin anuncios (iba el miércoles 18)
