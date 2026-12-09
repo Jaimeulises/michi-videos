@@ -260,6 +260,18 @@ Descripción:
 En Naruto, 先生 es su maestro. ¿A quién más se lo dicen en Japón? 👀 También al médico: 先生、ありがとうございました (sensei, arigatō gozaimashita), «Gracias, doctor». Nivel JLPT N5. #aprenderjapones #japones #nihongo #anime #naruto · Trazos: KanjiVG (CC BY-SA 3.0)
 ```
 
+### S9 · En japonés, el verbo no cambia con la persona (たべます, わたし)
+
+**[Descargar el vídeo (43 s)](https://raw.githubusercontent.com/Jaimeulises/michi-videos/laminas/seguidores/seguidores-persona.mp4)**
+
+Portada: el segundo 0, con el título y たべます en grande. (9 de diciembre.)
+
+Descripción:
+
+```
+En japonés, el verbo no cambia con la persona 🤯 たべます (tabemasu) es como, comes, come, comemos, coméis y comen. いきます (ikimasu), voy, vas, va, vamos, vais y van. ¿Y quién? Lo dice el contexto. Si のみます es «bebo», ¿cómo se dice «bebemos»? 👀 Nivel JLPT N5. #aprenderjapones #japones #japonesparaprincipiantes #nihongo #JLPTN5 · Trazos: KanjiVG (CC BY-SA 3.0)
+```
+
 ---
 
 ## En pausa · Sin anuncios (iba el miércoles 18)
