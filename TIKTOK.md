@@ -272,6 +272,18 @@ Descripción:
 En japonés, el verbo no cambia con la persona 🤯 たべます (tabemasu) es como, comes, come, comemos, coméis y comen. いきます (ikimasu), voy, vas, va, vamos, vais y van. ¿Y quién? Lo dice el contexto. Si のみます es «bebo», ¿cómo se dice «bebemos»? 👀 Nivel JLPT N5. #aprenderjapones #japones #japonesparaprincipiantes #nihongo #JLPTN5 · Trazos: KanjiVG (CC BY-SA 3.0)
 ```
 
+### S10 · Los días de la semana en japonés esconden planetas (月曜日 … 日曜日)
+
+**[Descargar el vídeo (47 s)](https://raw.githubusercontent.com/Jaimeulises/michi-videos/laminas/seguidores/seguidores-dias.mp4)**
+
+Portada: el segundo 0, con el título y 月火水木金土日 en grande. (11 de diciembre.)
+
+Descripción:
+
+```
+Los días de la semana en japonés esconden planetas 🪐 月曜日 lunes (Luna), 火曜日 martes (Marte, estrella de fuego), 水曜日 miércoles (Mercurio, de agua), 木曜日 jueves (Júpiter, de madera), 金曜日 viernes (Venus, de oro), 土曜日 sábado (Saturno, de tierra), 日曜日 domingo (Sol). ¿Cuál es tu día favorito? Escríbelo en japonés 👀 Nivel JLPT N5. #aprenderjapones #japones #japonesparaprincipiantes #nihongo #JLPTN5 · Trazos: KanjiVG (CC BY-SA 3.0)
+```
+
 ---
 
 ## En pausa · Sin anuncios (iba el miércoles 18)
