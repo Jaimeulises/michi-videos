@@ -284,6 +284,18 @@ Descripción:
 Los días de la semana en japonés esconden planetas 🪐 月曜日 lunes (Luna), 火曜日 martes (Marte, estrella de fuego), 水曜日 miércoles (Mercurio, de agua), 木曜日 jueves (Júpiter, de madera), 金曜日 viernes (Venus, de oro), 土曜日 sábado (Saturno, de tierra), 日曜日 domingo (Sol). ¿Cuál es tu día favorito? Escríbelo en japonés 👀 Nivel JLPT N5. #aprenderjapones #japones #japonesparaprincipiantes #nihongo #JLPTN5 · Trazos: KanjiVG (CC BY-SA 3.0)
 ```
 
+### S11 · En japonés, algunos kanji se suman como dibujos (休 = 人 + 木, 明 = 日 + 月)
+
+**[Descargar el vídeo (31 s)](https://raw.githubusercontent.com/Jaimeulises/michi-videos/laminas/seguidores/seguidores-suma.mp4)**
+
+Portada: el segundo 0, con el título y 人 + 木 = ? en grande. (12 de diciembre.)
+
+Descripción:
+
+```
+En japonés, algunos kanji se suman como dibujos ✍️ 人 (persona) + 木 (árbol) = 休, una persona apoyada en un árbol: 休み (yasumi), descanso. 日 (sol) + 月 (luna) = 明: 明るい (akarui), luminoso. Ahora tú: 木 + 木 + 木 = ? 👀 Nivel JLPT N5. #aprenderjapones #japones #kanji #nihongo #JLPTN5 · Trazos: KanjiVG (CC BY-SA 3.0)
+```
+
 ---
 
 ## En pausa · Sin anuncios (iba el miércoles 18)
