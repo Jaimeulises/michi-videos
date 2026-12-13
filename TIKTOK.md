@@ -296,6 +296,18 @@ Descripción:
 En japonés, algunos kanji se suman como dibujos ✍️ 人 (persona) + 木 (árbol) = 休, una persona apoyada en un árbol: 休み (yasumi), descanso. 日 (sol) + 月 (luna) = 明: 明るい (akarui), luminoso. Ahora tú: 木 + 木 + 木 = ? 👀 Nivel JLPT N5. #aprenderjapones #japones #kanji #nihongo #JLPTN5 · Trazos: KanjiVG (CC BY-SA 3.0)
 ```
 
+### S12 · Si vas a Japón, tienes que saber leer esto (出口, 入口)
+
+**[Descargar el vídeo (30 s)](https://raw.githubusercontent.com/Jaimeulises/michi-videos/laminas/seguidores/seguidores-deguchi.mp4)**
+
+Portada: el segundo 0, con el título y 出口 入口 en grande. (13 de diciembre.)
+
+Descripción:
+
+```
+Si vas a Japón, tienes que saber leer esto 🚉 口 es boca, y también abertura. 出 (salir) + 口 = 出口 (deguchi), salida. 入 (entrar) + 口 = 入口 (iriguchi), entrada. Ahora tú: 人 (persona) + 口 (boca) = ? 👀 Nivel JLPT N5. #aprenderjapones #japones #viajeajapon #nihongo #JLPTN5 · Trazos: KanjiVG (CC BY-SA 3.0)
+```
+
 ---
 
 ## En pausa · Sin anuncios (iba el miércoles 18)
