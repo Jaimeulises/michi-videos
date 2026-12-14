@@ -308,6 +308,18 @@ Descripción:
 Si vas a Japón, tienes que saber leer esto 🚉 口 es boca, y también abertura. 出 (salir) + 口 = 出口 (deguchi), salida. 入 (entrar) + 口 = 入口 (iriguchi), entrada. Ahora tú: 人 (persona) + 口 (boca) = ? 👀 Nivel JLPT N5. #aprenderjapones #japones #viajeajapon #nihongo #JLPTN5 · Trazos: KanjiVG (CC BY-SA 3.0)
 ```
 
+### S13 · En japonés, para preguntar solo añades una sílaba (か)
+
+**[Descargar el vídeo (36 s)](https://raw.githubusercontent.com/Jaimeulises/michi-videos/laminas/seguidores/seguidores-ka.mp4)**
+
+Portada: el segundo 0, con el título y か en grande. (14 de diciembre.)
+
+Descripción:
+
+```
+En japonés, para preguntar solo añades una sílaba: か 🤯 おとうさんは いしゃです (tu padre es médico) → おとうさんは いしゃですか (¿tu padre es médico?). Y ni hace falta escribir «？». Si わかります es «entiendo», ¿cómo preguntas «¿entiendes?»? 👀 Nivel JLPT N5. #aprenderjapones #japones #japonesparaprincipiantes #nihongo #JLPTN5 · Trazos: KanjiVG (CC BY-SA 3.0)
+```
+
 ---
 
 ## En pausa · Sin anuncios (iba el miércoles 18)
