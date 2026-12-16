@@ -320,6 +320,18 @@ Descripción:
 En japonés, para preguntar solo añades una sílaba: か 🤯 おとうさんは いしゃです (tu padre es médico) → おとうさんは いしゃですか (¿tu padre es médico?). Y ni hace falta escribir «？». Si わかります es «entiendo», ¿cómo preguntas «¿entiendes?»? 👀 Nivel JLPT N5. #aprenderjapones #japones #japonesparaprincipiantes #nihongo #JLPTN5 · Trazos: KanjiVG (CC BY-SA 3.0)
 ```
 
+### S14 · «Quiero» en japonés: cambia dos letras (ます → たい)
+
+**[Descargar el vídeo (42 s)](https://raw.githubusercontent.com/Jaimeulises/michi-videos/laminas/seguidores/seguidores-tai.mp4)**
+
+Portada: el segundo 0, con el título y たい en grande. (16 de diciembre.)
+
+Descripción:
+
+```
+«Quiero» en japonés: cambia dos letras 🤯 たべます (como) → たべたい (quiero comer). いきます (voy) → いきたい (quiero ir). Vale con todos los verbos: ます → たい. Y con です suena educado: にほんへ いきたいです, quiero ir a Japón 🇯🇵 Si のみます es «bebo», ¿cómo dices «quiero beber»? 👀 Nivel JLPT N5. #aprenderjapones #japones #japonesparaprincipiantes #nihongo #JLPTN5 · Trazos: KanjiVG (CC BY-SA 3.0)
+```
+
 ---
 
 ## En pausa · Sin anuncios (iba el miércoles 18)
