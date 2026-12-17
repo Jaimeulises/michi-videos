@@ -332,6 +332,30 @@ Descripción:
 «Quiero» en japonés: cambia dos letras 🤯 たべます (como) → たべたい (quiero comer). いきます (voy) → いきたい (quiero ir). Vale con todos los verbos: ます → たい. Y con です suena educado: にほんへ いきたいです, quiero ir a Japón 🇯🇵 Si のみます es «bebo», ¿cómo dices «quiero beber»? 👀 Nivel JLPT N5. #aprenderjapones #japones #japonesparaprincipiantes #nihongo #JLPTN5 · Trazos: KanjiVG (CC BY-SA 3.0)
 ```
 
+### S15 · «Me gusta» en japonés funciona como en español (すき)
+
+**[Descargar el vídeo (44 s)](https://raw.githubusercontent.com/Jaimeulises/michi-videos/laminas/seguidores/seguidores-suki.mp4)**
+
+Portada: el segundo 0, con el título y すき en grande. (17 de diciembre.)
+
+Descripción:
+
+```
+«Me gusta» en japonés funciona como en español 🤯 Lo que te gusta lleva が, la marca de sujeto: ねこが すきです, me gustan los gatos 🐱 すき es «me gusta» (y dicho a alguien, «me gustas» 😳). だいすき es «me encanta»: おんがくが だいすきです, me encanta la música 🎶 Si にほん es «Japón», ¿cómo dices «me gusta Japón»? 👀 Nivel JLPT N5. #aprenderjapones #japones #japonesparaprincipiantes #nihongo #JLPTN5 · Trazos: KanjiVG (CC BY-SA 3.0)
+```
+
+### S16 · Si te invitan en japonés, contesta con esto (ませんか → ましょう)
+
+**[Descargar el vídeo (38 s)](https://raw.githubusercontent.com/Jaimeulises/michi-videos/laminas/seguidores/seguidores-mashou.mp4)**
+
+Portada: el segundo 0, con el título y ましょう en grande. (18 de diciembre.)
+
+Descripción:
+
+```
+Si te invitan en japonés, contesta con esto 👇 いっしょに いきませんか (¿vamos juntos?) → ええ、いきましょう (sí, vamos) 🙌 Solo cambias el final: ませんか → ましょう. Vale con todos los verbos: えいがを みませんか (¿vemos una peli?) → いいですね。みましょう (¡qué bien! veámosla) 🎬 Si のみます es «bebo», ¿cómo dices «¡bebamos!»? 👀 Nivel JLPT N5. #aprenderjapones #japones #japonesparaprincipiantes #nihongo #JLPTN5 · Trazos: KanjiVG (CC BY-SA 3.0)
+```
+
 ---
 
 ## En pausa · Sin anuncios (iba el miércoles 18)
