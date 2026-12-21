@@ -358,6 +358,20 @@ Si te invitan en japonés, contesta con esto 👇 いっしょに いきませ�
 
 ---
 
+### S17 · «No es caro» en japonés: cambia el final (い → くない)
+
+**[Descargar el vídeo (45 s)](https://raw.githubusercontent.com/Jaimeulises/michi-videos/laminas/seguidores/seguidores-kunai.mp4)**
+
+Portada: el segundo 0, con el título y くない en grande. (21 de diciembre.)
+
+Descripción:
+
+```
+«No es caro» en japonés: cambia el final 👇 たかい (es caro) → たかくない (no es caro). Quitas la い y pones くない, y vale con muchos adjetivos: からい (pica) → からくない (no pica) 🌶️ Ojo con la trampa: いい (es bueno) → よくない (no es bueno) ⚠️ Si むずかしい es «es difícil», ¿cómo dices «no es difícil»? 👀 Nivel JLPT N5. #aprenderjapones #japones #japonesparaprincipiantes #nihongo #JLPTN5 · Trazos: KanjiVG (CC BY-SA 3.0)
+```
+
+---
+
 ## En pausa · Sin anuncios (iba el miércoles 18)
 
 **[Descargar el vídeo (29 s)](https://raw.githubusercontent.com/Jaimeulises/michi-videos/primera-tanda/primera-tanda/sin-anuncios.mp4)**
