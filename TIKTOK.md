@@ -385,6 +385,21 @@ Descripción:
 ¿Por qué en japonés se dice «pan como»? 🍞 Porque el verbo va al final de la frase: パンをたべます (como pan), palabra a palabra «pan como». Y en わたしはがくせいです (soy estudiante), です también va al final. Por eso hay que escuchar hasta el final 👂 ¿Qué otra regla quieres? 👀 Nivel JLPT N5. #aprenderjapones #japones #japonesparaprincipiantes #nihongo #JLPTN5 · Trazos: KanjiVG (CC BY-SA 3.0)
 ```
 
+
+---
+
+### S19 · «No me gusta» en japonés, sin sonar borde (すきじゃない)
+
+**[Descargar el vídeo (51 s)](https://raw.githubusercontent.com/Jaimeulises/michi-videos/laminas/seguidores/seguidores-nogusta.mp4)**
+
+Portada: el segundo 0, con el título y じゃない en grande. (30 de diciembre.)
+
+Descripción:
+
+```
+«No me gusta» en japonés, sin sonar borde 👇 すき (me gusta) → すきじゃない (no me gusta): no cambias el final, añades じゃない. Ojo: きらい suena mucho más fuerte, casi «lo odio» ⚠️ Lo natural, como en español: さかなは あまり すきじゃないです (no me gusta mucho el pescado) 🐟 Si ねこが すきです es «me gustan los gatos», ¿cómo dices «no me gustan mucho los gatos»? 👀 Nivel JLPT N5. #aprenderjapones #japones #japonesparaprincipiantes #nihongo #JLPTN5 · Trazos: KanjiVG (CC BY-SA 3.0)
+```
+
 ---
 
 ## En pausa · Sin anuncios (iba el miércoles 18)
