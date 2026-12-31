@@ -400,6 +400,18 @@ Descripción:
 «No me gusta» en japonés, sin sonar borde 👇 すき (me gusta) → すきじゃない (no me gusta): no cambias el final, añades じゃない. Ojo: きらい suena mucho más fuerte, casi «lo odio» ⚠️ Lo natural, como en español: さかなは あまり すきじゃないです (no me gusta mucho el pescado) 🐟 Si ねこが すきです es «me gustan los gatos», ¿cómo dices «no me gustan mucho los gatos»? 👀 Nivel JLPT N5. #aprenderjapones #japones #japonesparaprincipiantes #nihongo #JLPTN5 · Trazos: KanjiVG (CC BY-SA 3.0)
 ```
 
+### S20 · «No quiero» en japonés: ya lo sabes (たくない)
+
+**[Descargar el vídeo (48 s)](https://raw.githubusercontent.com/Jaimeulises/michi-videos/laminas/seguidores/seguidores-takunai.mp4)**
+
+Portada: el segundo 0, con el título y たくない en grande. (31 de diciembre.)
+
+Descripción:
+
+```
+«No quiero» en japonés: ya lo sabes 👇 たべたい (quiero comer) acaba en い, como たかい (es caro). Y たかい → たかくない (no es caro), así que たべたい → たべたくない (no quiero comer) ✅ Frase útil: きょうは なにも したくないです (hoy no quiero hacer nada) 🛋️ Si いきたい es «quiero ir», ¿cómo dices «no quiero ir»? 👀 Nivel JLPT N5. #aprenderjapones #japones #japonesparaprincipiantes #nihongo #JLPTN5 · Trazos: KanjiVG (CC BY-SA 3.0)
+```
+
 ---
 
 ## En pausa · Sin anuncios (iba el miércoles 18)
