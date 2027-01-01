@@ -412,6 +412,18 @@ Descripción:
 «No quiero» en japonés: ya lo sabes 👇 たべたい (quiero comer) acaba en い, como たかい (es caro). Y たかい → たかくない (no es caro), así que たべたい → たべたくない (no quiero comer) ✅ Frase útil: きょうは なにも したくないです (hoy no quiero hacer nada) 🛋️ Si いきたい es «quiero ir», ¿cómo dices «no quiero ir»? 👀 Nivel JLPT N5. #aprenderjapones #japones #japonesparaprincipiantes #nihongo #JLPTN5 · Trazos: KanjiVG (CC BY-SA 3.0)
 ```
 
+### S21 · «El japonés no es fácil», en japonés (じゃない)
+
+**[Descargar el vídeo (45 s)](https://raw.githubusercontent.com/Jaimeulises/michi-videos/laminas/seguidores/seguidores-janai.mp4)**
+
+Portada: el segundo 0, con el título y じゃない en grande. (1 de enero.)
+
+Descripción:
+
+```
+«El japonés no es fácil», en japonés 😅 にほんごは かんたんじゃないです. ¿Por qué じゃない y no くない? Muchos adjetivos en い cambian el final: たかい → たかくない (no es caro). Pero かんたん (fácil) no acaba en い: añades じゃない. Y lo mismo con personas: わたしは にほんじんじゃないです (no soy japonés) ✅ Si わたしは がくせいです es «soy estudiante», ¿cómo dices «no soy estudiante»? 👀 Nivel JLPT N5. #aprenderjapones #japones #japonesparaprincipiantes #nihongo #JLPTN5 · Trazos: KanjiVG (CC BY-SA 3.0)
+```
+
 ---
 
 ## En pausa · Sin anuncios (iba el miércoles 18)
